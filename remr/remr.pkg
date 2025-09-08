@@ -1,4 +1,7 @@
-D 'eventbaseline': Eventbaseline Correct event study after xthdidregress Use eventbaseline With STATA 19
+D 'remr': Implement robust error meta-regression method for dose–response meta-analysis Use remr With STATA 19
 D
-F eventbaseline.ado
-F eventbaseline.sthlp
+F remr.ado
+F remr.pkg
+F remr.sthlp
+F xblc.ado
+F xblc.sthlp
